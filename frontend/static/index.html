@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>房源推荐助手</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <div class="sidebar__header">
+                <h1>房源助手</h1>
+                <button id="btn-new-thread" title="新建会话">+</button>
+            </div>
+            <div class="sidebar__user">
+                <label for="input-user-id">用户ID</label>
+                <input id="input-user-id" type="text" value="default_user" />
+            </div>
+            <ul id="thread-list" class="thread-list"></ul>
+        </aside>
+        <main class="chat">
+            <div class="chat__header">
+                <h2 id="chat-title">房源推荐助手</h2>
+                <span id="chat-status" class="status"></span>
+            </div>
+            <div id="chat-messages" class="chat__messages"></div>
+            <form id="chat-form" class="chat__input-area">
+                <input id="chat-input" type="text" placeholder="输入消息..." autocomplete="off" />
+                <button type="submit">发送</button>
+            </form>
+        </main>
+    </div>
+    <script src="/static/js/api.js"></script>
+    <script src="/static/js/interrupt.js"></script>
+    <script src="/static/js/chat.js"></script>
+    <script src="/static/js/thread.js"></script>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
